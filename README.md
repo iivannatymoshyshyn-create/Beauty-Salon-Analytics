@@ -23,7 +23,7 @@ Clients are segmented into four loyalty tiers based on **average check**, **visi
 > **Churn Definition:** A client is classified as **Lost (Tier 4)** if they have not visited the studio for **more than 6 months** from the dataset cutoff date.
 
 ## 🛠️ Tech Stack & Tools
-- **Google Sheets:** Data cleaning, customer ID anonymization, cohort grouping by first visit period (`Pre-2022`, `2022–2023`, `2024+`), and automated tier assignment formulas.
+- **Google Sheets:** Data cleaning, advanced formulas, cohort modeling, and custom metrics calculation.
 - **Power BI:** Interactive dashboards, DAX measures, and visual distribution of revenue across loyalty tiers and tenure cohorts.
 - **Beauty Salon CRM / POS Data:** Transactional visit history, service revenue tracking, and client retention logs.
 
