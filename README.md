@@ -1,6 +1,7 @@
 # Beauty Studio Customer Segmentation & Loyalty Analytics
 
 🔗 **[View Interactive Google Sheets Project](https://docs.google.com/spreadsheets/d/1N7BseX_32_P9PIgPA8d9tQbpzDtCYNuZIaQk6qnW_tU/edit?usp=sharing)**
+📊 **[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/ivanna.tymoshyshyn/viz/CustomerSegmentationRevenuebyLoyaltyTier/Dashboard1)**
 
 ## 📌 Project Overview
 This project focuses on customer segmentation, retention analysis, and loyalty program modeling for a beauty salon operations dataset (analyzing the top 150 most frequent clients generating **4,707,490 UAH** in total revenue). The goal is to evaluate visit frequency, average check, and recency to group clients into actionable loyalty tiers and build data-driven retention and upsell strategies.
